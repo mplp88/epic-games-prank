@@ -20,6 +20,12 @@
 
     <meta name="twitter:card" content="summary_large_image" />
 
+    <!-- Redirect automático (fallback sin JS) -->
+    <meta
+      http-equiv="refresh"
+      content="3;url=https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+    />
+
     <title>Epic Games Store</title>
 
     <style>
@@ -77,17 +83,15 @@
         lo sentiste 😏
       </p>
 
-      <!-- Rick Roll -->
-      <iframe
-        src="https://www.youtube.com/embed/dQw4w9WgXcQ?autoplay=1"
-        allow="autoplay; encrypted-media"
-        allowfullscreen
-      >
-      </iframe>
-
       <small>
         (Broma amistosa. Ningún vaquero fue lastimado en este engaño)
       </small>
     </div>
+    <!-- Redirect con JS (más confiable) -->
+    <script>
+      setTimeout(() => {
+        window.location.replace('https://www.youtube.com/watch?v=dQw4w9WgXcQ');
+      }, 5000);
+    </script>
   </body>
 </html>
