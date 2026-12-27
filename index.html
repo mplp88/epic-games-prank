@@ -1,48 +1,80 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
   <head>
     <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <!-- Open Graph (preview de Telegram) -->
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
     <meta
       property="og:title"
       content="Red Dead Redemption 2 | Download & Play RDR2 on PC - Epic Games Store"
     />
     <meta
       property="og:description"
-      content="Download and play Red Dead Redemption 2 for PC at the Epic Games Store. Red Dead Redemption 2 is an epic western tale of honor and loyalty at the dawn of the modern age."
+      content="Winner of over 175 Game of the Year Awards and recipient of over 250 perfect scores, Red Dead Redemption 2 is an epic tale of honor and loyalty at the dawn of the modern age."
     />
     <meta
       property="og:image"
       content="https://cdn1.epicgames.com/b30b6d1b4dfd4dcc93b5490be5e094e5/offer/RDR2476298253_Epic_Games_Wishlist_RDR2_2560x1440_V01-2560x1440-2a9ebe1f7ee202102555be202d5632ec.jpg"
     />
-    <meta property="og:url" content="https://tudominio.com/rdr2" />
-
-    <meta name="twitter:card" content="summary_large_image" />
-
-    <!-- Redirect automático (fallback sin JS) -->
     <meta
-      http-equiv="refresh"
-      content="3;url=https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+      property="og:image:secure_url"
+      content="https://cdn1.epicgames.com/b30b6d1b4dfd4dcc93b5490be5e094e5/offer/RDR2476298253_Epic_Games_Wishlist_RDR2_2560x1440_V01-2560x1440-2a9ebe1f7ee202102555be202d5632ec.jpg"
+    />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="2560" />
+    <meta property="og:image:height" content="1440" />
+    <meta
+      property="og:image:alt"
+      content="Red Dead Redemption 2 - Epic Games Store"
+    />
+    <meta property="og:url" content="https://tudominio.com/rdr2" />
+    <meta property="og:site_name" content="Epic Games Store" />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Red Dead Redemption 2 | Download & Play RDR2 on PC - Epic Games Store"
+    />
+    <meta
+      name="twitter:description"
+      content="Red Dead Redemption 2 is an epic tale of honor and loyalty at the dawn of the modern age."
+    />
+    <meta
+      name="twitter:image"
+      content="https://cdn1.epicgames.com/b30b6d1b4dfd4dcc93b5490be5e094e5/offer/RDR2476298253_Epic_Games_Wishlist_RDR2_2560x1440_V01-2560x1440-2a9ebe1f7ee202102555be202d5632ec.jpg"
     />
 
     <title>Epic Games Store</title>
 
     <style>
+      * {
+        box-sizing: border-box;
+      }
+
       body {
         margin: 0;
         background: #0f0f0f;
-        color: #ffffff;
-        font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+        color: #fff;
+        font-family:
+          system-ui,
+          -apple-system,
+          BlinkMacSystemFont,
+          sans-serif;
         display: flex;
         align-items: center;
         justify-content: center;
         min-height: 100vh;
+        padding: 20px;
       }
 
       .container {
+        width: 100%;
         max-width: 720px;
-        padding: 24px;
+        padding: 32px 24px;
         text-align: center;
         background: #1a1a1a;
         border-radius: 16px;
@@ -51,33 +83,29 @@
 
       h1 {
         color: #ff4444;
-        font-size: 2.4rem;
-        margin-bottom: 12px;
+        font-size: clamp(1.8rem, 5vw, 2.4rem);
+        margin: 0 0 16px;
       }
 
       p {
         font-size: 1.1rem;
-        margin-bottom: 20px;
+        line-height: 1.6;
+        margin: 0 0 20px;
         opacity: 0.9;
-      }
-
-      iframe {
-        width: 100%;
-        aspect-ratio: 16 / 9;
-        border-radius: 12px;
-        border: none;
       }
 
       small {
         display: block;
-        margin-top: 16px;
+        margin-top: 24px;
         opacity: 0.5;
       }
     </style>
   </head>
+
   <body>
-    <div class="container">
+    <main class="container">
       <h1>🎣 Te comiste el bait</h1>
+
       <p>
         Red Dead Redemption 2 <b>NO</b> está gratis en Epic… pero por un segundo
         lo sentiste 😏
@@ -86,8 +114,9 @@
       <small>
         (Broma amistosa. Ningún vaquero fue lastimado en este engaño)
       </small>
-    </div>
-    <!-- Redirect con JS (más confiable) -->
+    </main>
+
+    <!-- Redirect para visitantes normales -->
     <script>
       setTimeout(() => {
         window.location.replace('https://www.youtube.com/watch?v=dQw4w9WgXcQ');
